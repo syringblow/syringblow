@@ -1,18 +1,17 @@
 <div align="center">
   
 ![](https://komarev.com)
-![](https://komarev.com/ghpvc/?username=syringblow&label=cuties&style=plastic&color=e3e3e3&abbreviated=true)
+![](https://komarev.com/ghpvc/?username=syringblow&label=ඏ✿˚̣̣̣░&style=plastic&color=e3e3e3&abbreviated=true)
 
 <div align="center">
   
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&letterSpacing=0.15em&duration=3000&pause=1000&color=FFFFFF&vCenter=true&multiline=true&width=570&height=70&lines=When+I'm+always+right+I+bend+the+truth;%E3%85%A4%E3%85%A4It+only+hurts+because+it's+true.." alt="Typing SVG" /></a>
 
 
 
 
 
 
-<img width="340"  alt="image" src="https://i.postimg.cc/cJLYkspL/I-heart-my-fictional-boyfriend-(1).png" />
+<img width="740"  alt="image" src="https://i.postimg.cc/502Wj92M/uhoh.png" />
 
 
 $${\color{#ECE7E7}{ིྀ  𓎟𓎟𓎟𓎟𓎟𓎟𓎟ᛝ𓎟𓎟　†　𓎟𓎟ᛝ𓎟𓎟𓎟𓎟𓎟𓎟𓎟 ྀི}}$$
