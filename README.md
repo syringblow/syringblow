@@ -52,7 +52,9 @@ $${\color{#F2F2F2} ︶ ˚ uu \ smp, \ creepypastas, \ tmirb, \ south \ park, \ a
 
 
 <img width="740"  alt="image" src="https://i.postimg.cc/BvV3Xhmj/okbro.png" />
-<div align="center"> <div> ͜͡[ꭉׂ݂ᧉղ͠ȶ̱ꭉׂ݂ყ࣪](https://rentry.co/syringblow) [𝓐tabook](https://syringblow.atabook.org/) [ρꭉׂ݂ղ͠𐓯ׄ.cc](https://pronouns.cc/@syringblow) </div>
+<div align="center"> 
+  
+[ꭉׂ݂ᧉղ͠ȶ̱ꭉׂ݂ყ࣪](https://rentry.co/syringblow) [𝓐tabook](https://syringblow.atabook.org/) [ρꭉׂ݂ղ͠𐓯ׄ.cc](https://pronouns.cc/@syringblow) 
 
 
 </div>
