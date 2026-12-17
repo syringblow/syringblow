@@ -48,7 +48,7 @@ $${\color{#F2F2F2} ໒ 　ჩׅᧉ \ ৴ \ ȶჩׅᧉყ࣪ \ ৴ \ ιȶ \   ͝�
 $${\color{#F2F2F2} ◜fandoms: \ saihate \ station, \ bad \ things, \ homestuck, ꒱}$$<br>
 $${\color{#F2F2F2} ︶ ˚ uu \ smp, \ creepypastas, \ tmirb, \ south \ park, \ and \ more  }$$<br>
 
-  <div align="right">
+  <div align="center">
     
 [ꭉׂ݂ᧉղ͠ȶ̱ꭉׂ݂ყ࣪](https://rentry.co/syringblow)  [ρꭉׂ݂ղ͠𐓯ׄ.cc](https://pronouns.cc/@syringblow) 
 
