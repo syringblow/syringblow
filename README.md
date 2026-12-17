@@ -1,7 +1,8 @@
 <div align="center">
   
 ![](https://komarev.com)
-![](https://komarev.com/ghpvc/?username=syringblow&label=ඏ✿˚̣̣̣░&style=plastic&color=e3e3e3&abbreviated=true)
+![](https://komarev.com/ghpvc/?username=syringblow&label=%E0%B6%8F%E2%9C%BF%CB%9A%CC%A3%CC%A3%CC%A3%E2%96%91%20kyuties&style=plastic&color=e3e3e3&abbreviated=true)
+
 
 <div align="center">
   
@@ -13,17 +14,8 @@
 
 <img width="740"  alt="image" src="https://i.postimg.cc/502Wj92M/uhoh.png" />
 
+<img width="740"  alt="image" src="https://i.postimg.cc/VkYk8wPN/okok.png" />
 
-$${\color{#ECE7E7}{ིྀ  𓎟𓎟𓎟𓎟𓎟𓎟𓎟ᛝ𓎟𓎟　†　𓎟𓎟ᛝ𓎟𓎟𓎟𓎟𓎟𓎟𓎟 ྀི}}$$
-
-$${\color{#D5CECE}{rayㅤ૮₍ ˶• ˔  ต  ₎აㅤ;ㅤheㅤ৴ㅤitㅤ৴ㅤ they}}$$
-
-<h3 align="center">⑅  ㅤ۫　 $\textcolor{#E1E1E1}{\textsf{Ⓘ}}$ $\textcolor{#F3E4E4}{\textsf{c + h}}$ $\textcolor{#C1BEBE}{\textsf{
-encouraged}}$    ᵎᵎ    ︶   ꪆ<br> .    ㅤ۫　      ʾʿ    $\textcolor{#595959}{\textsf{ no dni ಇ block freely }}$         ㅤ۫　      ♩ ⠀</h5>
-
-$${\color{#F3F1F1}{mah ♡゙゙ links!! ㅤ꒰    ͜ ̣̣̥ ͜ᣟ݂ ۪۪۪⠀⠀ ◟ ͜ ◞      𓈒  ℘ ㅤ}}$$
-
- [rentry](https://rentry.co/syringblow)ㅤ[pronouns.cc](https://pronouns.cc/@syringblow_) ㅤ[atabook](https://syringblow.atabook.org/)ㅤ[discord](https://discord.com/users/1289607184799498315)
 
  <p>   <img  align="left" width="55%" height="100%" src="https://i.postimg.cc/P5ZZBp7V/ksfdsfsd.png" />
 
@@ -37,13 +29,12 @@ $${\color{#F3F1F1}{mah ♡゙゙ links!! ㅤ꒰    ͜ ̣̣̥ ͜ᣟ݂ ۪۪۪⠀�
 <div align="center"> <div>︶︶︶ ๑ ♡ ๑ ︶︶︶</div>
 
 
-$${\color{#F2F2F2} ໋݂  𓏵   ۪۪۪꒰   🐼 . \  byi ︵}$$<br>
-$${\color{#F2F2F2} ︶︶  ˚̣̣̣\ I'm \  VERY \   mentally \  𓏵◞  \ }$$<br>
-$${\color{#F2F2F2} ♡⏝⸝⸝ \ ill \ \ and \ emotinal \ ⠀ 𓏏}$$<br>
-$${\color{#}◞ 𓏼 \ and \ MAY \ ︶  disant  \ myself  ꒱
-}$$<br>
-$${\color{#F2F2F2} ◜ㅤfrom \ you \ or  \ ignore \ you \ please \ ◞}$$<br>
-$${\color{#F2F2F2} ໒ 　dont \ take \ it \ personally \ kayy.. \ . }$$<br>
+$${\color{#F2F2F2} ໋݂  𓏵   ۪۪۪꒰   🐼 . \  ⍺‌ִׁ‌ᖚ𝚝 \ ოᥱ ︵}$$<br>
+$${\color{#F2F2F2} ︶︶  ˚̣̣̣\ ꭉׂ݂α͡ყ࣪ \  ₒᵣ \   𐓯ׄƙׁׅ֑ᧉᧉȶ̱ \  𓏵◞  \ }$$<br>
+$${\color{#F2F2F2} ♡⏝⸝⸝ \ ოℓო  \ &͟&͟⠀ \ 𐓯ׄιղ͠g͡ℓᧉ \ ⠀ 𓏏}$$<br>
+$${\color{#}◞ 𓏼 \ narcissistic \ traits \  +  \ ოᧉղ͠ȶ̱α͡ℓℓყ࣪ \ ιℓℓ  ꒱ }$$<br>
+$${\color{#F2F2F2} ◜ㅤιℓოƒ𐓯ׄ  \ + \ b݊ƒƒ  \  ̣̣̣֦𓈒۪₊ \ ղ͠σ͡  \ ԃׄղ͠ι  \ ◞}$$<br>
+$${\color{#F2F2F2} ໒ 　ჩׅᧉ \ ৴ \ ȶ̱ჩׅᧉყ࣪ \ ৴ \ ιȶ̱ \  ꭵ꯱͜ ͝་།  \ iwc \ all \ times . }$$<br>
   </div>
  <div>︵︵︵ ๑ ♡ ๑ ︵︵︵</div>
 
