@@ -17,7 +17,7 @@
 <img width="740"  alt="image" src="https://i.postimg.cc/VkYk8wPN/okok.png" />
 
 
- <p>   <img  align="left" width="55%" height="100%" src="https://i.postimg.cc/P5ZZBp7V/ksfdsfsd.png" />
+ <p>   <img  align="left" width="55%" height="100%" src="https://i.postimg.cc/4dpHNTBd/yyyy.png" />
 
 <div align="right">
 
@@ -26,28 +26,29 @@
 <div> ‎ ‎ ‎ ‎ </div>
 
 <div align="center">
-<div align="center"> <div>︶︶︶ ๑ ♡ ๑ ︶︶︶</div>
+<div align="center"> <div>𐑺݄𓏑ᩧ݂۟𐑼ㅤ݄֟፝𓈒ִㅤ𑂯︨︡₋ᮬ𖹭₋︧︠ᧆㅤ𝄂𝄄ִ̤۟۟ㅤ</div>
+<br>
 
-
-$${\color{#F2F2F2} ໋݂  𓏵   ۪۪۪꒰   🐼 . \  ⍺‌ִׁ‌ᖚ𝚝 \ ოᥱ ︵}$$<br>
-$${\color{#F2F2F2} ︶︶  ˚̣̣̣\ ꭉׂ݂α͡ყ࣪ \  ₒᵣ \   𐓯ׄƙׁׅ֑ᧉᧉȶ̱ \  𓏵◞  \ }$$<br>
-$${\color{#F2F2F2} ♡⏝⸝⸝ \ ოℓო  \ &͟&͟⠀ \ 𐓯ׄιղ͠g͡ℓᧉ \ ⠀ 𓏏}$$<br>
-$${\color{#}◞ 𓏼 \ narcissistic \ traits \  +  \ ოᧉղ͠ȶ̱α͡ℓℓყ࣪ \ ιℓℓ  ꒱ }$$<br>
-$${\color{#F2F2F2} ◜ㅤιℓოƒ𐓯ׄ  \ + \ b݊ƒƒ  \  ̣̣̣֦𓈒۪₊ \ ղ͠σ͡  \ ԃׄղ͠ι  \ ◞}$$<br>
-$${\color{#F2F2F2} ໒ 　ჩׅᧉ \ ৴ \ ȶ̱ჩׅᧉყ࣪ \ ৴ \ ιȶ̱ \  ꭵ꯱͜ ͝་།  \ iwc \ all \ times . }$$<br>
+𐔌ᣟ ᵉ̳༷۫  :trollface:   ⍺ᖚ𝚝  ოᥱ ︵  ݃ᩚ̫.𓈒🏁⌣ຽ ͡ ݁꒱ <br>
+$${\color{#F2F2F2} ︶︶  ˚̣̣̣\ ꭉׂ݂αყ࣪ \  ₒᵣ  \   𐓯ׄƙׁׅ֑ᧉᧉȶ̱ \  𓏵◞  \ }$$<br>
+$${\color{#F2F2F2} ♡⏝⸝⸝ \ ოℓო  \  n   \  𐓯ׄιղgℓᧉ  \  ⠀ 𓏏 \ }$$<br>
+$${\color{#F2F2F2}◞ 𓏼 \ narcissistic \ traits \  +  \ ოᧉղtαllყ࣪ \ ill  ꒱ }$$<br>
+$${\color{#F2F2F2} ◜ㅤιℓოƒs  \ + \ b݊ƒƒ  \  ̣̣̣֦𓈒۪₊ \ ղσ  \ ԃׄղi  \ ◞}$$<br>
+$${\color{#F2F2F2} ໒ 　ჩׅᧉ \ ৴ \ ȶჩׅᧉყ࣪ \ ৴ \ ιȶ \   ͝་།  \ iwc \ all \ times . }$$<br>
   </div>
- <div>︵︵︵ ๑ ♡ ๑ ︵︵︵</div>
+ <div>་། ͡ ͡་ ͡ ͡ ͡ ͡   ᵉ̳༷۫ 𑄝 ᵉ̳༷۫ ་ ͡ ͡་ ͡ ͡་ ͡ ͡</div>
 
 
 <img src="https://i.postimg.cc/g0g05GY9/68747470733a2f2f66696c65732e636174626f782e6d6f652f723262776e6b2e706e67-(1).png"  width="27%" height="25%"/>
 
-<div align="center"> <div>︶︶︶ ๑ ♡ ๑ ︶︶︶</div>
+<div align="center"> <div> ͜͡ ͜་ ͜͡ ͜་͜ ͜་   ᵉ̳༷۫ 𑄝 ᵉ̳༷۫ ་ ͜͡ ͜་་ ͜͡ ͜་ ͜͡ ͜་ </div>
   
-$${\color{#F2F2F2} ◜𓏼  fandoms: \ saihate \ station, \ yttd, \ homestuck,  . ꒱}$$<br>
-$${\color{#F2F2F2} ︶ ˚ bad \ things, \ creepypastas, \ owm, \ okegom, \ and \ more  }$$<br>
+$${\color{#F2F2F2} ◜𓏼  fandoms: \ saihate \ station, \ bad \ things, \ homestuck,  . ꒱}$$<br>
+$${\color{#F2F2F2} ︶ ˚ uu \ smp, \ creepypastas, \ tmirb, \ south \ park, \ and \ more  }$$<br>
 
 
 
+<img width="740"  alt="image" src="https://i.postimg.cc/BvV3Xhmj/okbro.png" />
 
 
-
+</div>
