@@ -43,12 +43,16 @@ $${\color{#F2F2F2} ໒ 　ჩׅᧉ \ ৴ \ ȶჩׅᧉყ࣪ \ ৴ \ ιȶ \   ͝�
 
 <div align="center"> <div> ͜͡ ͜་ ͜͡ ͜་͜ ͜་   ᵉ̳༷۫ 𑄝 ᵉ̳༷۫ ་ ͜͡ ͜་་ ͜͡ ͜་ ͜͡ ͜་ </div>
   
-$${\color{#F2F2F2} ◜𓏼  fandoms: \ saihate \ station, \ bad \ things, \ homestuck, ꒱}$$<br>
+$${\color{#F2F2F2} ◜fandoms: \ saihate \ station, \ bad \ things, \ homestuck, ꒱}$$<br>
 $${\color{#F2F2F2} ︶ ˚ uu \ smp, \ creepypastas, \ tmirb, \ south \ park, \ and \ more  }$$<br>
 
-<br>
+
+
+
+
 
 <img width="740"  alt="image" src="https://i.postimg.cc/BvV3Xhmj/okbro.png" />
+<div align="center"> <div> ͜͡[ꭉׂ݂ᧉղ͠ȶ̱ꭉׂ݂ყ࣪](https://rentry.co/syringblow) [𝓐tabook](https://syringblow.atabook.org/) [ρꭉׂ݂ղ͠𐓯ׄ.cc](https://pronouns.cc/@syringblow) </div>
 
 
 </div>
