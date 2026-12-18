@@ -1,7 +1,9 @@
 <div align="center">
   
 ![](https://komarev.com)
-![](https://komarev.com/ghpvc/?username=syringblow&label=%E0%B6%8F%E2%9C%BF%CB%9A%CC%A3%CC%A3%CC%A3%E2%96%91%20kyuties&style=plastic&color=e3e3e3&abbreviated=true)
+![](https://komarev.com/ghpvc/?username=syringblow&label=%E0%B6%8F%E2%9C%BF%CB%9A%CC%A3%CC%A3%CC%A3%E2%96%91%20kyuties&style=plastic&color=000000&abbreviated=true)
+
+[![Hits](https://hits.sh/github.com/syringblow.svg?label=%CB%9A%CC%A3%CC%A3%CC%A3%E2%96%91&extraCount=631&color=000000&labelColor=000000&logo=4chan)](https://hits.sh/github.com/syringblow/)
 
 [𝓐tabook](https://syringblow.atabook.org/)
 
