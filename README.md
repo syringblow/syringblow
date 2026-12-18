@@ -1,11 +1,8 @@
 <div align="center">
-  
-![](https://komarev.com)
-![](https://komarev.com/ghpvc/?username=syringblow&label=%E0%B6%8F%E2%9C%BF%CB%9A%CC%A3%CC%A3%CC%A3%E2%96%91%20kyuties&style=plastic&color=000000&abbreviated=true)
+
 
 [![Hits](https://hits.sh/github.com/syringblow.svg?label=%CB%9A%CC%A3%CC%A3%CC%A3%E2%96%91&extraCount=631&color=000000&labelColor=000000&logo=4chan)](https://hits.sh/github.com/syringblow/)
 
-[𝓐tabook](https://syringblow.atabook.org/)
 
 
 <div align="center">
@@ -18,8 +15,11 @@
 
 <img width="740"  alt="image" src="https://i.postimg.cc/wBTtD4zf/ezgif-com-gif-maker.gif" />
 
-<img width="740"  alt="image" src="https://i.postimg.cc/VkYk8wPN/okok.png" />
 
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Crafty+Girls&duration=1&pause=100000&color=FFFFFF&background=0301F600&width=70&height=39&lines=%E0%A7%A1%CD%8F%E3%82%9C%DD%82%DD%82%F0%93%88%92%D6%B5%DB%AB%ED%95%9C)](https://git.io/typing-svg) [![Typing SVG](https://readme-typing-svg.demolab.com?font=Crafty+Girls&duration=1&pause=100000&color=D7D7D7&background=0301F600&width=50&height=39&lines=%E1%A5%80%DD%82%E0%BC%B7%E1%A3%9F%DD%82++)](https://git.io/typing-svg) [![Typing SVG](https://readme-typing-svg.demolab.com?font=Crafty+Girls&duration=1&pause=100000&color=C5C5C5FF&background=0301F600&width=110&height=39&lines=When+I+fou)](https://git.io/typing-svg)[![Typing SVG](https://readme-typing-svg.demolab.com?font=Crafty+Girls&duration=1&pause=100000&color=E4E4E4FF&background=0301F600&width=140&height=39&lines=nd+out)](https://git.io/typing-svg) [![Typing SVG](https://readme-typing-svg.demolab.com?font=Crafty+Girls&duration=1&pause=100000&color=E1E1E1FF&background=0301F600&width=129&height=39&lines=I'd+fallen+)](https://git.io/typing-svg) [![Typing SVG](https://readme-typing-svg.demolab.com?font=Crafty+Girls&duration=1&pause=100000&color=C5C5C5FF&background=0301F600&width=120&height=39&lines=for+you)](https://git.io/typing-svg) [![Typing SVG](https://readme-typing-svg.demolab.com?font=Crafty+Girls&duration=1&pause=100000&color=FBFBFB&background=0301F600&width=90&height=39&lines=l+%CD%9C%CD%9D+%D7%81%DB%AA%E0%BA%BD+%CD%9C%CD%9C%E2%A8%B7%E2%99%A1%E3%82%99)](https://git.io/typing-svg)
+
+
+<img width="740"  alt="image" src="https://i.postimg.cc/VkYk8wPN/okok.png" />
 
  <p>   <img  align="left" width="55%" height="100%" src="https://i.postimg.cc/4dpHNTBd/yyyy.png" />
 
@@ -33,9 +33,9 @@
 <div align="center"> <div>𐑺݄𓏑ᩧ݂۟𐑼ㅤ݄֟፝𓈒ִㅤ𑂯︨︡₋ᮬ𖹭₋︧︠ᧆㅤ𝄂𝄄ִ̤۟۟ㅤ</div>
 <br>
 
-𐔌ᣟ ᵉ̳༷۫  :trollface:   ⍺ᖚ𝚝  ოᥱ ︵  ݃ᩚ̫.𓈒🏁⌣ຽ ͡ ݁꒱ <br>
-$${\color{#F2F2F2} ︶︶  ˚̣̣̣\ ꭉׂ݂αყ࣪ \  ₒᵣ  \   𐓯ׄƙׁׅ֑ᧉᧉȶ̱ \  𓏵◞  \ }$$<br>
-$${\color{#F2F2F2} ♡⏝⸝⸝ \ ოℓო  \  n   \  𐓯ׄιղgℓᧉ  \  ⠀ 𓏏 \ }$$<br>
+𐔌ᣟ ᵉ̳༷۫  :trollface:   α͡b݊ȶ̱ ოᧉ ︵  ݃ᩚ̫.𓈒🏁⌣ຽ ͡ ݁꒱ <br>
+$${\color{#F2F2F2} ︶︶  ˚̣̣̣\ ꭉׂ݂αყ࣪ \  ₒᵣ  \  \ 𐓯ׄƙׁׅ֑ᧉᧉȶ̱ \  𓏵◞  \ }$$<br>
+$${\color{#F2F2F2} ♡⏝⸝⸝ \ ოℓო  \  n   \  𐓯ׄιղgle  \  ⠀ 𓏏 \ }$$<br>
 $${\color{#F2F2F2}◞ 𓏼 \ narcissistic \ traits \  +  \ ოᧉղtαllყ࣪ \ ill  ꒱ }$$<br>
 $${\color{#F2F2F2} ◜ㅤιℓოƒs  \ + \ b݊ƒƒ  \  ̣̣̣֦𓈒۪₊ \ ղσ  \ ԃׄղi  \ ◞}$$<br>
 $${\color{#F2F2F2} ໒ 　ჩׅᧉ \ ৴ \ ȶჩׅᧉყ࣪ \ ৴ \ ιȶ \   ͝་།  \ iwc \ all \ times . }$$<br>
@@ -49,7 +49,7 @@ $${\color{#F2F2F2} ໒ 　ჩׅᧉ \ ৴ \ ȶჩׅᧉყ࣪ \ ৴ \ ιȶ \   ͝�
   
 $${\color{#F2F2F2} ◜fandoms: \ saihate \ station, \ bad \ things, \ homestuck, ꒱}$$<br>
 $${\color{#F2F2F2} ︶ ˚ uu \ smp, \ creepypastas, \ tmirb, \ south \ park, \ and \ more  }$$<br>
-[ꭉׂ݂ᧉղ͠ȶ̱ꭉׂ݂ყ࣪](https://rentry.co/syringblow)  [ρꭉׂ݂ղ͠𐓯ׄ.cc](https://pronouns.cc/@syringblow) 
+[ꭉׂ݂ᧉղ͠ȶ̱ꭉׂ݂ყ࣪](https://rentry.co/syringblow)  [ρꭉׂ݂ղ͠𐓯ׄ.cc](https://pronouns.cc/@syringblow)  [新b݊σ͡σ͡ƙׁׅ֑](https://syringblow.atabook.org/)
 
 
 
@@ -58,7 +58,7 @@ $${\color{#F2F2F2} ︶ ˚ uu \ smp, \ creepypastas, \ tmirb, \ south \ park, \ a
 
 
 
-<img width="740"  alt="image" src="https://i.postimg.cc/BvV3Xhmj/okbro.png" />
+<img width="740"  alt="image" src="https://i.postimg.cc/ZRPsdqLz/ahhahsd.png" />
 
 
 
