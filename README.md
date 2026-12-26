@@ -49,7 +49,6 @@ $${\color{#F2F2F2} ໒ 　ჩׅᧉ \ ৴ \ ȶჩׅᧉყ࣪ \ ৴ \ ιȶ \   ͝�
   
 $${\color{#F2F2F2} ◜fandoms: \ saihate \ station, \ bad \ things, \ homestuck, ꒱}$$<br>
 $${\color{#F2F2F2} ︶ ˚ uu \ smp, \ creepypastas, \ tmirb, \ south \ park, \ and \ more  }$$<br>
-
 <a href="https://rentry.co/syringblow">
 <img src="https://i.postimg.cc/CLk8FmJ4/rentry3.png" width="60"></a>   <a href="https://syringblow.atabook.org/">
 <img src="https://i.postimg.cc/nVs7WHDr/atabook2.png" width="60"></a>  <a href="https://pronouns.cc/@syringblow_">
